@@ -1,0 +1,26 @@
+# 빌드 결과물
+target/
+
+# 민감 정보 (API 키, 비밀번호)
+src/main/resources/application.properties
+
+# 다운로드된 이미지
+images/
+
+# Eclipse 설정
+.classpath
+.project
+.settings/
+.metadata/
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 로그
+*.log
+logs/

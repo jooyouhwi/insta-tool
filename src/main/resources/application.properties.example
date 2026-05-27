@@ -1,0 +1,20 @@
+# 서버 포트
+server.port=8081
+
+# Thymeleaf
+spring.thymeleaf.cache=false
+spring.thymeleaf.encoding=UTF-8
+
+# 업로드 이미지 저장 경로 (본인 PC 경로로 변경 가능)
+app.image.save-path=./images
+
+# Claude API 키 (https://console.anthropic.com 에서 발급)
+# 이 파일을 application.properties 로 복사한 후 아래 값을 실제 키로 교체하세요
+app.claude.api-key=YOUR_CLAUDE_API_KEY_HERE
+
+# 파일 업로드 크기 제한
+spring.servlet.multipart.max-file-size=50MB
+spring.servlet.multipart.max-request-size=50MB
+
+# 로그 레벨
+logging.level.com.instatool=DEBUG
